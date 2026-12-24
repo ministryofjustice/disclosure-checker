@@ -31,8 +31,8 @@ group :development, :test do
   gem "debug"
   gem "dotenv-rails"
   gem "factory_bot_rails"
-  gem "i18n-tasks", ">= 1.2.0"
-  gem "rspec-rails", ">= 8.0.5"
+  gem "i18n-tasks", ">= 1.3.0"
+  gem "rspec-rails", ">= 8.1.1"
 end
 
 group :test do
