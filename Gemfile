@@ -28,7 +28,7 @@ group :development do
 end
 
 group :development, :test do
-  gem "debug"
+  gem "debug", ">= 1.11.2"
   gem "dotenv-rails"
   gem "factory_bot_rails"
   gem "i18n-tasks", ">= 1.2.0"
